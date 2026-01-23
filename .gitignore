@@ -1,71 +1,42 @@
-# Deployment and system files
-*.sh~
-
-# Logs and temporary files
-*.log
-*.tmp
-*.swp
-
-# Environment files
+```
+# Environment variables
 .env
 .env.local
 *.env.*
 
-# Editors
-.vscode/
-.idea/
+# Logs
+*.log
 
-# Python
-__pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
-*.so
+# Temporary files
+*.tmp
+*.swp
 
-# Dependencies
-.venv/
-venv/
-env/
-ENV/
-.ENV/
-node_modules/
-julia-*/
-zig*/
-
-# Build outputs
-build/
-dist/
-target/
+# Build artifacts
+*.o
+*.obj
 *.out
 *.exe
 *.dll
 *.so
-*.dylib
+*.a
 
-# Coverage
-.coverage
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+.pytest_cache/
+.mypy_cache/
+venv/
+.venv/
+target/
+.gradle/
+
+# Distribution artifacts
+dist/
+build/
 coverage/
 htmlcov/
-
-# OS generated files
-.DS_Store
-Thumbs.db
-.directory
-*.swp
-*.swo
-
-# MyPy
-.mypy_cache/
-.dmypy.json
-dmypy.json
-
-# PyTest
-.pytest_cache/
-
-# Gradle
-.gradle/
-build/
+.coverage
 
 # Compressed files
 *.zip
@@ -86,7 +57,12 @@ build/
 *.Z
 *.lz
 *.lzo
-*.tar.gz
-*.tar.bz2
-*.tar.xz
-*.tar.zst
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+```
